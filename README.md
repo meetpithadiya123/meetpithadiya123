@@ -43,8 +43,8 @@
 <img src="assets/cta.svg" width="100%" alt="Let's build something great together"/>
 
 <a href="https://meet-pithadiya.vercel.app"><img src="assets/btn-portfolio.svg" width="23%" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="assets/btn-linkedin.svg" width="23%" alt="LinkedIn"/></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="assets/btn-email.svg" width="23%" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/meet-pithadiya"><img src="assets/btn-linkedin.svg" width="23%" alt="LinkedIn"/></a>
+<a href="mailto:meet.temp123@gmail.com"><img src="assets/btn-email.svg" width="23%" alt="Email"/></a>
 <a href="https://github.com/meetpithadiya123"><img src="assets/btn-github.svg" width="23%" alt="GitHub"/></a>
 
 <img src="assets/footer.svg" width="100%" alt="footer"/>
